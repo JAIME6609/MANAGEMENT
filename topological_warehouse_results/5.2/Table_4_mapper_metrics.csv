@@ -1,0 +1,4 @@
+Scenario,Mapper nodes,Mapper edges,Connected components,Largest component ratio,Mean degree,Average clustering
+Baseline,28,67,1,1.0000,4.7857,0.6039
+Disrupted,19,41,1,1.0000,4.3158,0.4767
+Reconfigured,23,57,1,1.0000,4.9565,0.6277

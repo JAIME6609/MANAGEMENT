@@ -1,0 +1,7 @@
+Comparison,Homology dimension,Bottleneck distance,Wasserstein distance
+Baseline vs Disrupted,H0,0.5966,15.4444
+Baseline vs Disrupted,H1,0.1810,5.1653
+Baseline vs Disrupted,H2,0.1132,1.5716
+Baseline vs Reconfigured,H0,0.6231,8.9986
+Baseline vs Reconfigured,H1,0.2537,5.0937
+Baseline vs Reconfigured,H2,0.0821,0.7514

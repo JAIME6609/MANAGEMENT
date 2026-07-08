@@ -1,0 +1,10 @@
+Scenario,Homology dimension,Finite features,Mean lifetime,Max lifetime,Persistence mass
+Baseline,H0,93,2.1614,3.2168,201.0116
+Baseline,H1,49,0.2158,0.5804,10.5753
+Baseline,H2,12,0.0781,0.1733,0.9367
+Disrupted,H0,94,2.0143,3.2511,189.3406
+Disrupted,H1,53,0.2474,0.6545,13.1106
+Disrupted,H2,23,0.1084,0.3345,2.4923
+Reconfigured,H0,94,2.0793,2.9195,195.4499
+Reconfigured,H1,56,0.2340,0.7958,13.1027
+Reconfigured,H2,12,0.0799,0.1839,0.9590

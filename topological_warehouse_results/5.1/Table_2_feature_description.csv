@@ -1,0 +1,10 @@
+Feature,Operational meaning,MBSE traceability role
+"x, y",Event coordinates in the virtual warehouse layout.,Spatial state of physical and digital-twin entities.
+dwell_time,Local waiting or handling duration at an event point.,Verification metric for delay and congestion requirements.
+queue_length,Estimated process pressure around a location or resource.,Constraint variable for throughput-stability requirements.
+bin_occupancy,Storage-utilization ratio for the associated bin or zone.,Parametric evidence for inventory balance and storage policy.
+sku_velocity,Normalized demand velocity of the handled SKU family.,Demand-state input for allocation and picking strategy models.
+throughput_rate,Estimated local outbound processing rate.,Verification variable for system-level flow performance.
+travel_distance,Cumulative distance traveled within the order episode.,Evidence for route-efficiency and ergonomic requirements.
+picker_load,Approximate number of items handled in the episode.,Human-resource and workload model variable.
+temporal_phase,Normalized wave index in the operating day.,Time-state variable for scenario comparison and digital-thread analysis.

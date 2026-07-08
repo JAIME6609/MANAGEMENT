@@ -1,0 +1,4 @@
+scenario,Events,Orders,Mean_dwell_time,Mean_queue_length,Mean_bin_occupancy,Mean_sku_velocity,Mean_throughput_rate,Mean_travel_distance,Mean_congestion_intensity
+Baseline,3491,434,0.8067,1.4704,0.6953,0.6660,35.1623,49.6460,0.0375
+Disrupted,3462,437,1.6344,3.3653,0.7179,0.6686,28.9443,35.8819,0.3079
+Reconfigured,3461,427,0.6906,1.7331,0.6940,0.6690,38.5396,47.9198,0.0755

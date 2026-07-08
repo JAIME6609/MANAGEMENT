@@ -1,0 +1,11 @@
+Module,Version
+numpy,2.3.5
+pandas,2.2.3
+matplotlib,3.10.8
+scipy,1.17.0
+sklearn,1.8.0
+networkx,3.6.1
+ripser,0.6.15
+persim,0.3.8
+gudhi,3.12.0
+kmapper,2.1.0
